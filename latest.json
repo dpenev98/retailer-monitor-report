@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "selected_scan": {
-    "scan_id": "2026-12-21T18-51-24.069991Z-6adb8ffa4754440caf886c21f57dd2f9",
-    "started_at_utc": "2026-12-21T18:51:24.069991Z",
-    "finished_at_utc": "2026-12-21T18:59:06.837136Z",
+    "scan_id": "2026-12-21T19-00-58.014629Z-663dfc64b8a345b88bbb52a2476b75a1",
+    "started_at_utc": "2026-12-21T19:00:58.014629Z",
+    "finished_at_utc": "2026-12-21T19:07:31.180602Z",
     "application_version": "0.1.0",
     "application_commit": null,
     "warnings": []
@@ -27,14 +27,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:11.847761Z",
+      "observed_at_utc": "2026-12-21T19:05:49.661070Z",
       "history": {
         "previous_price_bgn": "0.57",
         "historical_minimum_bgn": "0.57",
         "first_observed_at_utc": "2026-12-11T16:22:56.293344Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:11.847761Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:49.661070Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     },
     "offers_under_threshold": [
@@ -50,14 +50,14 @@
         "availability": "available",
         "raw_availability": "На склад\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T18:57:11.847761Z",
+        "observed_at_utc": "2026-12-21T19:05:49.661070Z",
         "history": {
           "previous_price_bgn": "0.57",
           "historical_minimum_bgn": "0.57",
           "first_observed_at_utc": "2026-12-11T16:22:56.293344Z",
-          "latest_observed_at_utc": "2026-12-21T18:57:11.847761Z",
+          "latest_observed_at_utc": "2026-12-21T19:05:49.661070Z",
           "latest_known_availability": "available",
-          "observation_count": 6
+          "observation_count": 7
         }
       },
       {
@@ -72,14 +72,14 @@
         "availability": "available",
         "raw_availability": "Налично\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T18:57:13.856198Z",
+        "observed_at_utc": "2026-12-21T19:05:51.546144Z",
         "history": {
           "previous_price_bgn": "0.76",
           "historical_minimum_bgn": "0.57",
           "first_observed_at_utc": "2026-08-12T18:09:35.299707Z",
-          "latest_observed_at_utc": "2026-12-21T18:57:13.856198Z",
+          "latest_observed_at_utc": "2026-12-21T19:05:51.546144Z",
           "latest_known_availability": "available",
-          "observation_count": 53
+          "observation_count": 54
         }
       },
       {
@@ -94,14 +94,14 @@
         "availability": "available",
         "raw_availability": "Налично\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T18:57:15.895620Z",
+        "observed_at_utc": "2026-12-21T19:05:53.545903Z",
         "history": {
           "previous_price_bgn": "1.15",
           "historical_minimum_bgn": "0.76",
           "first_observed_at_utc": "2026-11-20T16:53:59.803745Z",
-          "latest_observed_at_utc": "2026-12-21T18:57:15.895620Z",
+          "latest_observed_at_utc": "2026-12-21T19:05:53.545903Z",
           "latest_known_availability": "available",
-          "observation_count": 15
+          "observation_count": 16
         }
       },
       {
@@ -116,14 +116,14 @@
         "availability": "available",
         "raw_availability": "На склад\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T18:57:17.770324Z",
+        "observed_at_utc": "2026-12-21T19:05:55.491305Z",
         "history": {
-          "previous_price_bgn": "2.33",
+          "previous_price_bgn": "1.15",
           "historical_minimum_bgn": "0.96",
           "first_observed_at_utc": "2026-10-27T21:20:56.120476Z",
-          "latest_observed_at_utc": "2026-12-21T18:57:17.770324Z",
+          "latest_observed_at_utc": "2026-12-21T19:05:55.491305Z",
           "latest_known_availability": "available",
-          "observation_count": 18
+          "observation_count": 19
         }
       }
     ],
@@ -139,14 +139,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:55:41.598103Z",
+      "observed_at_utc": "2026-12-21T19:04:11.571792Z",
       "history": {
         "previous_price_bgn": "1771.98",
         "historical_minimum_bgn": "1619.99",
         "first_observed_at_utc": "2026-10-17T12:39:52.724709Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:41.598103Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:11.571792Z",
         "latest_known_availability": "available",
-        "observation_count": 40
+        "observation_count": 41
       }
     }
   },
@@ -163,14 +163,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:11.847761Z",
+      "observed_at_utc": "2026-12-21T19:05:49.661070Z",
       "history": {
         "previous_price_bgn": "0.57",
         "historical_minimum_bgn": "0.57",
         "first_observed_at_utc": "2026-12-11T16:22:56.293344Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:11.847761Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:49.661070Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     },
     {
@@ -185,14 +185,14 @@
       "availability": "available",
       "raw_availability": "Налично\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:13.856198Z",
+      "observed_at_utc": "2026-12-21T19:05:51.546144Z",
       "history": {
         "previous_price_bgn": "0.76",
         "historical_minimum_bgn": "0.57",
         "first_observed_at_utc": "2026-08-12T18:09:35.299707Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:13.856198Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:51.546144Z",
         "latest_known_availability": "available",
-        "observation_count": 53
+        "observation_count": 54
       }
     },
     {
@@ -207,14 +207,14 @@
       "availability": "available",
       "raw_availability": "Налично\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:15.895620Z",
+      "observed_at_utc": "2026-12-21T19:05:53.545903Z",
       "history": {
         "previous_price_bgn": "1.15",
         "historical_minimum_bgn": "0.76",
         "first_observed_at_utc": "2026-11-20T16:53:59.803745Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:15.895620Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:53.545903Z",
         "latest_known_availability": "available",
-        "observation_count": 15
+        "observation_count": 16
       }
     },
     {
@@ -229,14 +229,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:17.770324Z",
+      "observed_at_utc": "2026-12-21T19:05:55.491305Z",
       "history": {
-        "previous_price_bgn": "2.33",
+        "previous_price_bgn": "1.15",
         "historical_minimum_bgn": "0.96",
         "first_observed_at_utc": "2026-10-27T21:20:56.120476Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:17.770324Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:55.491305Z",
         "latest_known_availability": "available",
-        "observation_count": 18
+        "observation_count": 19
       }
     },
     {
@@ -251,14 +251,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:54:23.971699Z",
+      "observed_at_utc": "2026-12-21T19:02:58.484290Z",
       "history": {
-        "previous_price_bgn": "1660.50",
+        "previous_price_bgn": "1699.62",
         "historical_minimum_bgn": "1623.32",
         "first_observed_at_utc": "2026-08-15T05:41:20.381189Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:23.971699Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:58.484290Z",
         "latest_known_availability": "available",
-        "observation_count": 15
+        "observation_count": 16
       }
     },
     {
@@ -273,14 +273,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:55:41.598103Z",
+      "observed_at_utc": "2026-12-21T19:04:11.571792Z",
       "history": {
         "previous_price_bgn": "1771.98",
         "historical_minimum_bgn": "1619.99",
         "first_observed_at_utc": "2026-10-17T12:39:52.724709Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:41.598103Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:11.571792Z",
         "latest_known_availability": "available",
-        "observation_count": 40
+        "observation_count": 41
       }
     },
     {
@@ -295,14 +295,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:54:26.183270Z",
+      "observed_at_utc": "2026-12-21T19:03:00.412293Z",
       "history": {
-        "previous_price_bgn": "1834.57",
+        "previous_price_bgn": "1797.41",
         "historical_minimum_bgn": "1378.84",
         "first_observed_at_utc": "2026-08-07T05:28:56.761735Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:26.183270Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:00.412293Z",
         "latest_known_availability": "available",
-        "observation_count": 74
+        "observation_count": 75
       }
     },
     {
@@ -317,14 +317,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1 седмица?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:43.259591Z",
+      "observed_at_utc": "2026-12-21T19:04:13.388972Z",
       "history": {
         "previous_price_bgn": "1797.99",
         "historical_minimum_bgn": "1108.00",
         "first_observed_at_utc": "2026-08-07T20:36:05.565458Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:43.259591Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:13.388972Z",
         "latest_known_availability": "available",
-        "observation_count": 59
+        "observation_count": 60
       }
     },
     {
@@ -339,14 +339,14 @@
       "availability": "available",
       "raw_availability": "в склад.\nвъншен склад",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:54:46.071958Z",
+      "observed_at_utc": "2026-12-21T19:03:21.772629Z",
       "history": {
-        "previous_price_bgn": "1798.31",
+        "previous_price_bgn": "1798.29",
         "historical_minimum_bgn": "1465.44",
         "first_observed_at_utc": "2026-08-06T06:30:19.549786Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:46.071958Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:21.772629Z",
         "latest_known_availability": "available",
-        "observation_count": 37
+        "observation_count": 38
       }
     },
     {
@@ -361,14 +361,14 @@
       "availability": "available",
       "raw_availability": "в склад.\nвъншен склад",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:54:47.794413Z",
+      "observed_at_utc": "2026-12-21T19:03:23.010192Z",
       "history": {
         "previous_price_bgn": "1808.32",
         "historical_minimum_bgn": "1430.99",
         "first_observed_at_utc": "2026-08-06T06:30:18.940726Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:47.794413Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:23.010192Z",
         "latest_known_availability": "available",
-        "observation_count": 33
+        "observation_count": 34
       }
     },
     {
@@ -383,14 +383,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:54:27.471901Z",
+      "observed_at_utc": "2026-12-21T19:03:01.515288Z",
       "history": {
-        "previous_price_bgn": "1826.75",
+        "previous_price_bgn": "1815.01",
         "historical_minimum_bgn": "1680.04",
         "first_observed_at_utc": "2026-10-19T21:33:15.005612Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:27.471901Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:01.515288Z",
         "latest_known_availability": "available",
-        "observation_count": 32
+        "observation_count": 33
       }
     },
     {
@@ -405,14 +405,14 @@
       "availability": "available",
       "raw_availability": "Цена: 929,98 €\n На склад Код: 81433\nInStock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:51:49.332264Z",
+      "observed_at_utc": "2026-12-21T19:01:14.993807Z",
       "history": {
-        "previous_price_bgn": "1814.97",
+        "previous_price_bgn": "1818.88",
         "historical_minimum_bgn": "1443.17",
         "first_observed_at_utc": "2026-08-06T09:40:06.863400Z",
-        "latest_observed_at_utc": "2026-12-21T18:51:49.332264Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:14.993807Z",
         "latest_known_availability": "available",
-        "observation_count": 53
+        "observation_count": 54
       }
     },
     {
@@ -427,14 +427,14 @@
       "availability": "available",
       "raw_availability": "Цена: 929,98 €\n На склад Код: 81546\nInStock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:51:49.960835Z",
+      "observed_at_utc": "2026-12-21T19:01:15.547306Z",
       "history": {
-        "previous_price_bgn": "1857.65",
+        "previous_price_bgn": "1818.88",
         "historical_minimum_bgn": "1345.53",
         "first_observed_at_utc": "2026-08-06T09:40:06.343055Z",
-        "latest_observed_at_utc": "2026-12-21T18:51:49.960835Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:15.547306Z",
         "latest_known_availability": "available",
-        "observation_count": 36
+        "observation_count": 37
       }
     },
     {
@@ -449,14 +449,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:58:29.825026Z",
+      "observed_at_utc": "2026-12-21T19:07:00.167586Z",
       "history": {
-        "previous_price_bgn": "1873.84",
+        "previous_price_bgn": "1819.39",
         "historical_minimum_bgn": "1374.95",
         "first_observed_at_utc": "2026-08-07T20:37:03.730677Z",
-        "latest_observed_at_utc": "2026-12-21T18:58:29.825026Z",
+        "latest_observed_at_utc": "2026-12-21T19:07:00.167586Z",
         "latest_known_availability": "available",
-        "observation_count": 90
+        "observation_count": 91
       }
     },
     {
@@ -471,14 +471,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:44.135329Z",
+      "observed_at_utc": "2026-12-21T19:04:14.386926Z",
       "history": {
         "previous_price_bgn": "1828.00",
         "historical_minimum_bgn": "1531.98",
         "first_observed_at_utc": "2026-08-12T14:02:46.097651Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:44.135329Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:14.386926Z",
         "latest_known_availability": "available",
-        "observation_count": 71
+        "observation_count": 72
       }
     },
     {
@@ -493,14 +493,14 @@
       "availability": "available",
       "raw_availability": "Цена: 934,98 €\n На склад Код: 81536\nInStock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:51:50.555581Z",
+      "observed_at_utc": "2026-12-21T19:01:15.996255Z",
       "history": {
-        "previous_price_bgn": "1822.79",
+        "previous_price_bgn": "1828.66",
         "historical_minimum_bgn": "1407.26",
         "first_observed_at_utc": "2026-08-06T09:40:06.630102Z",
-        "latest_observed_at_utc": "2026-12-21T18:51:50.555581Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:15.996255Z",
         "latest_known_availability": "available",
-        "observation_count": 106
+        "observation_count": 107
       }
     },
     {
@@ -515,14 +515,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:54:29.686108Z",
+      "observed_at_utc": "2026-12-21T19:03:03.787123Z",
       "history": {
-        "previous_price_bgn": "1701.55",
+        "previous_price_bgn": "1836.52",
         "historical_minimum_bgn": "1457.07",
         "first_observed_at_utc": "2026-08-12T12:29:59.151348Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:29.686108Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:03.787123Z",
         "latest_known_availability": "available",
-        "observation_count": 28
+        "observation_count": 29
       }
     },
     {
@@ -537,14 +537,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:47.274215Z",
+      "observed_at_utc": "2026-12-21T19:06:21.978256Z",
       "history": {
         "previous_price_bgn": "1845.68",
         "historical_minimum_bgn": "1685.93",
         "first_observed_at_utc": "2026-08-25T17:47:32.823222Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:47.274215Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:21.978256Z",
         "latest_known_availability": "available",
-        "observation_count": 20
+        "observation_count": 21
       }
     },
     {
@@ -559,14 +559,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:55:12.369642Z",
+      "observed_at_utc": "2026-12-21T19:03:47.921885Z",
       "history": {
-        "previous_price_bgn": "1835.08",
+        "previous_price_bgn": "1849.41",
         "historical_minimum_bgn": "1461.04",
         "first_observed_at_utc": "2026-08-07T20:36:01.633944Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:12.369642Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:47.921885Z",
         "latest_known_availability": "available",
-        "observation_count": 73
+        "observation_count": 74
       }
     },
     {
@@ -581,14 +581,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:14.984222Z",
+      "observed_at_utc": "2026-12-21T19:03:50.260152Z",
       "history": {
-        "previous_price_bgn": "1845.31",
+        "previous_price_bgn": "1859.74",
         "historical_minimum_bgn": "1426.70",
         "first_observed_at_utc": "2026-08-07T20:36:00.599600Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:14.984222Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:50.260152Z",
         "latest_known_availability": "available",
-        "observation_count": 96
+        "observation_count": 97
       }
     },
     {
@@ -603,14 +603,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:18.654953Z",
+      "observed_at_utc": "2026-12-21T19:03:52.396383Z",
       "history": {
-        "previous_price_bgn": "1912.57",
+        "previous_price_bgn": "1860.50",
         "historical_minimum_bgn": "1359.26",
         "first_observed_at_utc": "2026-08-11T18:08:45.643773Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:18.654953Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:52.396383Z",
         "latest_known_availability": "available",
-        "observation_count": 41
+        "observation_count": 42
       }
     },
     {
@@ -625,14 +625,14 @@
       "availability": "available",
       "raw_availability": "Цена: 951,98 €\n На склад Код: 83093\nInStock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:51:51.202903Z",
+      "observed_at_utc": "2026-12-21T19:01:16.480763Z",
       "history": {
-        "previous_price_bgn": "1871.69",
+        "previous_price_bgn": "1861.91",
         "historical_minimum_bgn": "1854.09",
         "first_observed_at_utc": "2026-11-20T16:50:13.813561Z",
-        "latest_observed_at_utc": "2026-12-21T18:51:51.202903Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:16.480763Z",
         "latest_known_availability": "available",
-        "observation_count": 14
+        "observation_count": 15
       }
     },
     {
@@ -647,14 +647,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:21.011370Z",
+      "observed_at_utc": "2026-12-21T19:03:54.736055Z",
       "history": {
         "previous_price_bgn": "1867.70",
         "historical_minimum_bgn": "1867.70",
         "first_observed_at_utc": "2026-12-11T16:21:49.927364Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:21.011370Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:54.736055Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     },
     {
@@ -669,14 +669,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:58:18.970740Z",
+      "observed_at_utc": "2026-12-21T19:06:50.944793Z",
       "history": {
-        "previous_price_bgn": "1862.58",
+        "previous_price_bgn": "1875.72",
         "historical_minimum_bgn": "1527.50",
         "first_observed_at_utc": "2026-08-07T20:37:00.087245Z",
-        "latest_observed_at_utc": "2026-12-21T18:58:18.970740Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:50.944793Z",
         "latest_known_availability": "available",
-        "observation_count": 74
+        "observation_count": 75
       }
     },
     {
@@ -691,14 +691,14 @@
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:50.952879Z",
+      "observed_at_utc": "2026-12-21T19:05:24.610987Z",
       "history": {
-        "previous_price_bgn": "1887.24",
+        "previous_price_bgn": "1902.04",
         "historical_minimum_bgn": "1459.13",
         "first_observed_at_utc": "2026-08-07T20:36:36.341903Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:50.952879Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:24.610987Z",
         "latest_known_availability": "available",
-        "observation_count": 81
+        "observation_count": 82
       }
     },
     {
@@ -713,14 +713,14 @@
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:51.951998Z",
+      "observed_at_utc": "2026-12-21T19:05:26.886004Z",
       "history": {
-        "previous_price_bgn": "1836.97",
+        "previous_price_bgn": "1906.25",
         "historical_minimum_bgn": "1392.67",
         "first_observed_at_utc": "2026-08-12T12:31:26.291540Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:51.951998Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:26.886004Z",
         "latest_known_availability": "available",
-        "observation_count": 28
+        "observation_count": 29
       }
     },
     {
@@ -735,14 +735,14 @@
       "availability": "available",
       "raw_availability": "In stock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:52:44.309581Z",
+      "observed_at_utc": "2026-12-21T19:02:05.376929Z",
       "history": {
-        "previous_price_bgn": "1906.50",
+        "previous_price_bgn": "1919.59",
         "historical_minimum_bgn": "1493.61",
         "first_observed_at_utc": "2026-08-05T15:54:32.932939Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:44.309581Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:05.376929Z",
         "latest_known_availability": "available",
-        "observation_count": 57
+        "observation_count": 58
       }
     },
     {
@@ -757,14 +757,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:55:00.750859Z",
+      "observed_at_utc": "2026-12-21T19:03:36.861891Z",
       "history": {
-        "previous_price_bgn": "1922.58",
+        "previous_price_bgn": "1938.23",
         "historical_minimum_bgn": "1531.41",
         "first_observed_at_utc": "2026-08-07T08:05:52.374240Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:00.750859Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:36.861891Z",
         "latest_known_availability": "available",
-        "observation_count": 26
+        "observation_count": 27
       }
     },
     {
@@ -779,14 +779,14 @@
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност: във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:20.900489Z",
+      "observed_at_utc": "2026-12-21T19:05:58.540639Z",
       "history": {
         "previous_price_bgn": "1940.18",
         "historical_minimum_bgn": "1940.18",
         "first_observed_at_utc": "2026-11-20T16:54:12.204952Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:20.900489Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:58.540639Z",
         "latest_known_availability": "available",
-        "observation_count": 15
+        "observation_count": 16
       }
     },
     {
@@ -801,14 +801,14 @@
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:52.916691Z",
+      "observed_at_utc": "2026-12-21T19:05:30.390973Z",
       "history": {
         "previous_price_bgn": "1943.45",
         "historical_minimum_bgn": "1943.45",
         "first_observed_at_utc": "2026-11-22T22:29:33.659282Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:52.916691Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:30.390973Z",
         "latest_known_availability": "available",
-        "observation_count": 9
+        "observation_count": 10
       }
     },
     {
@@ -823,14 +823,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:02.474038Z",
+      "observed_at_utc": "2026-12-21T19:03:38.191322Z",
       "history": {
-        "previous_price_bgn": "1932.36",
+        "previous_price_bgn": "1948.01",
         "historical_minimum_bgn": "1494.25",
         "first_observed_at_utc": "2026-08-07T08:05:51.635021Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:02.474038Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:38.191322Z",
         "latest_known_availability": "available",
-        "observation_count": 47
+        "observation_count": 48
       }
     },
     {
@@ -845,14 +845,14 @@
       "availability": "available",
       "raw_availability": "външен склад\nДоставяме продукта от 2 до 5 дни след заявка!",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:54:55.059606Z",
+      "observed_at_utc": "2026-12-21T19:03:31.091692Z",
       "history": {
         "previous_price_bgn": "1951.49",
         "historical_minimum_bgn": "1898.15",
         "first_observed_at_utc": "2026-10-17T12:39:18.310680Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:55.059606Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:31.091692Z",
         "latest_known_availability": "available",
-        "observation_count": 23
+        "observation_count": 24
       }
     },
     {
@@ -867,14 +867,14 @@
       "availability": "available",
       "raw_availability": "In stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:52:45.605374Z",
+      "observed_at_utc": "2026-12-21T19:02:06.775189Z",
       "history": {
-        "previous_price_bgn": null,
+        "previous_price_bgn": "1953.85",
         "historical_minimum_bgn": "1953.85",
         "first_observed_at_utc": "2026-12-21T18:52:45.605374Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:45.605374Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:06.775189Z",
         "latest_known_availability": "available",
-        "observation_count": 1
+        "observation_count": 2
       }
     },
     {
@@ -889,14 +889,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:03.778242Z",
+      "observed_at_utc": "2026-12-21T19:03:39.561003Z",
       "history": {
-        "previous_price_bgn": "1981.26",
+        "previous_price_bgn": "1953.87",
         "historical_minimum_bgn": "1953.87",
         "first_observed_at_utc": "2026-11-12T16:35:53.822362Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:03.778242Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:39.561003Z",
         "latest_known_availability": "available",
-        "observation_count": 3
+        "observation_count": 4
       }
     },
     {
@@ -911,14 +911,14 @@
       "availability": "available",
       "raw_availability": "КУПИ ОНЛАЙН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:32.158372Z",
+      "observed_at_utc": "2026-12-21T19:05:02.502079Z",
       "history": {
         "previous_price_bgn": "1953.87",
         "historical_minimum_bgn": "1406.24",
         "first_observed_at_utc": "2026-08-05T20:02:09.250825Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:32.158372Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:02.502079Z",
         "latest_known_availability": "available",
-        "observation_count": 76
+        "observation_count": 77
       }
     },
     {
@@ -933,14 +933,14 @@
       "availability": "available",
       "raw_availability": "In stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:52:46.886732Z",
+      "observed_at_utc": "2026-12-21T19:02:07.844373Z",
       "history": {
-        "previous_price_bgn": null,
+        "previous_price_bgn": "1954.97",
         "historical_minimum_bgn": "1954.97",
         "first_observed_at_utc": "2026-12-21T18:52:46.886732Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:46.886732Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:07.844373Z",
         "latest_known_availability": "available",
-        "observation_count": 1
+        "observation_count": 2
       }
     },
     {
@@ -955,14 +955,14 @@
       "availability": "available",
       "raw_availability": "външен склад\nДоставяме продукта от 2 до 5 дни след заявка!",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:54:56.172919Z",
+      "observed_at_utc": "2026-12-21T19:03:32.415829Z",
       "history": {
-        "previous_price_bgn": "1974.88",
+        "previous_price_bgn": "1962.28",
         "historical_minimum_bgn": "1962.28",
         "first_observed_at_utc": "2026-10-23T10:05:02.519910Z",
-        "latest_observed_at_utc": "2026-12-21T18:54:56.172919Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:32.415829Z",
         "latest_known_availability": "available",
-        "observation_count": 12
+        "observation_count": 13
       }
     },
     {
@@ -977,14 +977,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:52.939776Z",
+      "observed_at_utc": "2026-12-21T19:06:26.778439Z",
       "history": {
-        "previous_price_bgn": "1941.44",
+        "previous_price_bgn": "1963.97",
         "historical_minimum_bgn": "1396.46",
         "first_observed_at_utc": "2026-08-07T20:36:58.138341Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:52.939776Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:26.778439Z",
         "latest_known_availability": "available",
-        "observation_count": 39
+        "observation_count": 40
       }
     },
     {
@@ -999,14 +999,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:52:32.164294Z",
+      "observed_at_utc": "2026-12-21T19:01:53.824245Z",
       "history": {
-        "previous_price_bgn": "1955.83",
+        "previous_price_bgn": "1969.52",
         "historical_minimum_bgn": "1556.84",
         "first_observed_at_utc": "2026-08-06T12:56:09.581850Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:32.164294Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:53.824245Z",
         "latest_known_availability": "available",
-        "observation_count": 52
+        "observation_count": 53
       }
     },
     {
@@ -1021,14 +1021,14 @@
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност: във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T18:57:21.934204Z",
+      "observed_at_utc": "2026-12-21T19:05:59.720816Z",
       "history": {
-        "previous_price_bgn": "1955.83",
+        "previous_price_bgn": "1971.48",
         "historical_minimum_bgn": "1556.84",
         "first_observed_at_utc": "2026-08-07T20:36:48.888879Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:21.934204Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:59.720816Z",
         "latest_known_availability": "available",
-        "observation_count": 60
+        "observation_count": 61
       }
     },
     {
@@ -1043,14 +1043,14 @@
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:53.920238Z",
+      "observed_at_utc": "2026-12-21T19:05:31.997638Z",
       "history": {
-        "previous_price_bgn": "1956.30",
+        "previous_price_bgn": "1971.63",
         "historical_minimum_bgn": "1623.12",
         "first_observed_at_utc": "2026-08-12T18:09:13.796314Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:53.920238Z",
+        "latest_observed_at_utc": "2026-12-21T19:05:31.997638Z",
         "latest_known_availability": "available",
-        "observation_count": 69
+        "observation_count": 70
       }
     },
     {
@@ -1065,14 +1065,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:52:27.410108Z",
+      "observed_at_utc": "2026-12-21T19:01:49.048921Z",
       "history": {
-        "previous_price_bgn": "1965.61",
+        "previous_price_bgn": "1981.26",
         "historical_minimum_bgn": "1519.68",
         "first_observed_at_utc": "2026-08-06T12:56:08.107528Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:27.410108Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:49.048921Z",
         "latest_known_availability": "available",
-        "observation_count": 100
+        "observation_count": 101
       }
     },
     {
@@ -1087,14 +1087,14 @@
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност: във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:22.982492Z",
+      "observed_at_utc": "2026-12-21T19:06:00.714166Z",
       "history": {
-        "previous_price_bgn": "1967.56",
+        "previous_price_bgn": "1981.26",
         "historical_minimum_bgn": "1521.64",
         "first_observed_at_utc": "2026-08-07T20:36:48.284293Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:22.982492Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:00.714166Z",
         "latest_known_availability": "available",
-        "observation_count": 90
+        "observation_count": 91
       }
     },
     {
@@ -1109,14 +1109,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:52:28.452435Z",
+      "observed_at_utc": "2026-12-21T19:01:50.201869Z",
       "history": {
-        "previous_price_bgn": "1758.29",
+        "previous_price_bgn": "1985.17",
         "historical_minimum_bgn": "1425.80",
         "first_observed_at_utc": "2026-08-06T12:56:11.289893Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:28.452435Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:50.201869Z",
         "latest_known_availability": "available",
-        "observation_count": 21
+        "observation_count": 22
       }
     },
     {
@@ -1131,14 +1131,14 @@
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:24.294286Z",
+      "observed_at_utc": "2026-12-21T19:06:01.927875Z",
       "history": {
-        "previous_price_bgn": null,
+        "previous_price_bgn": "1987.12",
         "historical_minimum_bgn": "1987.12",
         "first_observed_at_utc": "2026-12-21T18:57:24.294286Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:24.294286Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:01.927875Z",
         "latest_known_availability": "available",
-        "observation_count": 1
+        "observation_count": 2
       }
     },
     {
@@ -1153,14 +1153,14 @@
       "availability": "available",
       "raw_availability": "В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:53:07.198937Z",
+      "observed_at_utc": "2026-12-21T19:02:17.663222Z",
       "history": {
-        "previous_price_bgn": "1920.63",
+        "previous_price_bgn": "2002.77",
         "historical_minimum_bgn": "1603.78",
         "first_observed_at_utc": "2026-10-17T12:37:28.710688Z",
-        "latest_observed_at_utc": "2026-12-21T18:53:07.198937Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:17.663222Z",
         "latest_known_availability": "available",
-        "observation_count": 36
+        "observation_count": 37
       }
     },
     {
@@ -1175,14 +1175,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:05.175990Z",
+      "observed_at_utc": "2026-12-21T19:03:40.857020Z",
       "history": {
-        "previous_price_bgn": null,
+        "previous_price_bgn": "2008.64",
         "historical_minimum_bgn": "2008.64",
         "first_observed_at_utc": "2026-12-21T18:55:05.175990Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:05.175990Z",
+        "latest_observed_at_utc": "2026-12-21T19:03:40.857020Z",
         "latest_known_availability": "available",
-        "observation_count": 1
+        "observation_count": 2
       }
     },
     {
@@ -1197,14 +1197,14 @@
       "availability": "available",
       "raw_availability": "В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:53:09.192664Z",
+      "observed_at_utc": "2026-12-21T19:02:18.467693Z",
       "history": {
-        "previous_price_bgn": "1615.52",
+        "previous_price_bgn": "2014.50",
         "historical_minimum_bgn": "1615.52",
         "first_observed_at_utc": "2026-10-17T12:37:30.390585Z",
-        "latest_observed_at_utc": "2026-12-21T18:53:09.192664Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:18.467693Z",
         "latest_known_availability": "available",
-        "observation_count": 11
+        "observation_count": 12
       }
     },
     {
@@ -1219,14 +1219,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:52:26.427278Z",
+      "observed_at_utc": "2026-12-21T19:01:48.185222Z",
       "history": {
-        "previous_price_bgn": null,
+        "previous_price_bgn": "2041.89",
         "historical_minimum_bgn": "2041.89",
         "first_observed_at_utc": "2026-12-21T18:52:26.427278Z",
-        "latest_observed_at_utc": "2026-12-21T18:52:26.427278Z",
+        "latest_observed_at_utc": "2026-12-21T19:01:48.185222Z",
         "latest_known_availability": "available",
-        "observation_count": 1
+        "observation_count": 2
       }
     },
     {
@@ -1241,14 +1241,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:30.826174Z",
+      "observed_at_utc": "2026-12-21T19:06:06.561660Z",
       "history": {
-        "previous_price_bgn": "2031.05",
+        "previous_price_bgn": "2089.86",
         "historical_minimum_bgn": "2031.05",
         "first_observed_at_utc": "2026-11-20T16:54:20.754568Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:30.826174Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:06.561660Z",
         "latest_known_availability": "available",
-        "observation_count": 10
+        "observation_count": 11
       }
     },
     {
@@ -1263,14 +1263,14 @@
       "availability": "available",
       "raw_availability": "In stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:53:40.530563Z",
+      "observed_at_utc": "2026-12-21T19:02:26.274608Z",
       "history": {
-        "previous_price_bgn": "2017.34",
+        "previous_price_bgn": "2105.27",
         "historical_minimum_bgn": "2017.34",
         "first_observed_at_utc": "2026-11-20T16:51:43.538857Z",
-        "latest_observed_at_utc": "2026-12-21T18:53:40.530563Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:26.274608Z",
         "latest_known_availability": "available",
-        "observation_count": 10
+        "observation_count": 11
       }
     },
     {
@@ -1285,14 +1285,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:57:32.236656Z",
+      "observed_at_utc": "2026-12-21T19:06:07.384273Z",
       "history": {
         "previous_price_bgn": "2110.67",
         "historical_minimum_bgn": "2110.67",
         "first_observed_at_utc": "2026-12-11T16:23:10.099821Z",
-        "latest_observed_at_utc": "2026-12-21T18:57:32.236656Z",
+        "latest_observed_at_utc": "2026-12-21T19:06:07.384273Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     },
     {
@@ -1307,14 +1307,14 @@
       "availability": "available",
       "raw_availability": "наличен\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:32.834915Z",
+      "observed_at_utc": "2026-12-21T19:04:04.562763Z",
       "history": {
-        "previous_price_bgn": "2115.80",
+        "previous_price_bgn": "2135.16",
         "historical_minimum_bgn": "2075.08",
         "first_observed_at_utc": "2026-11-20T16:52:50.429873Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:32.834915Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:04.562763Z",
         "latest_known_availability": "available",
-        "observation_count": 15
+        "observation_count": 16
       }
     },
     {
@@ -1329,14 +1329,14 @@
       "availability": "available",
       "raw_availability": "КУПИ ОНЛАЙН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:23.706288Z",
+      "observed_at_utc": "2026-12-21T19:04:54.203897Z",
       "history": {
-        "previous_price_bgn": "1953.87",
+        "previous_price_bgn": "2149.46",
         "historical_minimum_bgn": "1367.13",
         "first_observed_at_utc": "2026-08-05T20:02:13.488200Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:23.706288Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:54.203897Z",
         "latest_known_availability": "available",
-        "observation_count": 109
+        "observation_count": 110
       }
     },
     {
@@ -1351,14 +1351,14 @@
       "availability": "available",
       "raw_availability": "In stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:53:44.066948Z",
+      "observed_at_utc": "2026-12-21T19:02:27.019742Z",
       "history": {
         "previous_price_bgn": "2159.67",
         "historical_minimum_bgn": "2159.67",
         "first_observed_at_utc": "2026-12-11T16:20:02.290983Z",
-        "latest_observed_at_utc": "2026-12-21T18:53:44.066948Z",
+        "latest_observed_at_utc": "2026-12-21T19:02:27.019742Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     },
     {
@@ -1373,14 +1373,14 @@
       "availability": "available",
       "raw_availability": "наличен\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:35.904567Z",
+      "observed_at_utc": "2026-12-21T19:04:06.916478Z",
       "history": {
-        "previous_price_bgn": "2184.51",
+        "previous_price_bgn": "2204.49",
         "historical_minimum_bgn": "2142.46",
         "first_observed_at_utc": "2026-11-20T16:52:52.289344Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:35.904567Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:06.916478Z",
         "latest_known_availability": "available",
-        "observation_count": 15
+        "observation_count": 16
       }
     },
     {
@@ -1395,14 +1395,14 @@
       "availability": "available",
       "raw_availability": "наличен\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:55:39.003722Z",
+      "observed_at_utc": "2026-12-21T19:04:09.138493Z",
       "history": {
         "previous_price_bgn": "2226.46",
         "historical_minimum_bgn": "2226.46",
         "first_observed_at_utc": "2026-12-11T16:22:03.710693Z",
-        "latest_observed_at_utc": "2026-12-21T18:55:39.003722Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:09.138493Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     },
     {
@@ -1417,14 +1417,14 @@
       "availability": "available",
       "raw_availability": "КУПИ ОНЛАЙН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T18:56:14.509178Z",
+      "observed_at_utc": "2026-12-21T19:04:46.102103Z",
       "history": {
         "previous_price_bgn": "2305.92",
         "historical_minimum_bgn": "2305.92",
         "first_observed_at_utc": "2026-12-11T16:22:24.579392Z",
-        "latest_observed_at_utc": "2026-12-21T18:56:14.509178Z",
+        "latest_observed_at_utc": "2026-12-21T19:04:46.102103Z",
         "latest_known_availability": "available",
-        "observation_count": 6
+        "observation_count": 7
       }
     }
   ],
@@ -1435,11 +1435,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 1,
-      "duration_seconds": "20.47787",
+      "duration_seconds": "13.522756",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 1: Allstore product page did not expose one graphics-engine row",
       "last_successful_scan_at_utc": "2026-08-25T17:45:01.154418Z",
-      "consecutive_comparable_failures": 20,
+      "consecutive_comparable_failures": 21,
       "needs_diagnosis": true
     },
     {
@@ -1448,7 +1448,7 @@
       "status": "blocked",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "0.459244",
+      "duration_seconds": "0.396015",
       "failure_code": "blocked_access_denied",
       "failure_message": "HTTP 403",
       "last_successful_scan_at_utc": null,
@@ -1461,7 +1461,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "4.98077",
+      "duration_seconds": "3.583847",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1474,11 +1474,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 4,
-      "duration_seconds": "22.406096",
+      "duration_seconds": "19.712083",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 4: Datacom product page did not expose exactly one Product/Offer pair bound to the candidate name and final URL",
       "last_successful_scan_at_utc": "2026-08-14T06:42:04.591827Z",
-      "consecutive_comparable_failures": 76,
+      "consecutive_comparable_failures": 77,
       "needs_diagnosis": true
     },
     {
@@ -1487,7 +1487,7 @@
       "status": "completed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "3.204294",
+      "duration_seconds": "3.378164",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1500,7 +1500,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 16,
-      "duration_seconds": "21.13241",
+      "duration_seconds": "19.573344",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1513,7 +1513,7 @@
       "status": "completed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "2.875142",
+      "duration_seconds": "3.110017",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1526,7 +1526,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 3,
-      "duration_seconds": "5.939961",
+      "duration_seconds": "5.465",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1539,11 +1539,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "2.521032",
+      "duration_seconds": "1.877757",
       "failure_code": "listing_extraction_unhealthy",
       "failure_message": "JMT listing contained zero cards without its explicit empty-result marker",
       "last_successful_scan_at_utc": "2026-08-25T17:45:29.972369Z",
-      "consecutive_comparable_failures": 53,
+      "consecutive_comparable_failures": 54,
       "needs_diagnosis": true
     },
     {
@@ -1552,11 +1552,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "1.310101",
+      "duration_seconds": "1.167093",
       "failure_code": "listing_extraction_unhealthy",
       "failure_message": "Megamag listing contained zero visible cards without its exact empty notice",
       "last_successful_scan_at_utc": "2026-08-25T17:45:34.563169Z",
-      "consecutive_comparable_failures": 53,
+      "consecutive_comparable_failures": 54,
       "needs_diagnosis": true
     },
     {
@@ -1565,7 +1565,7 @@
       "status": "completed",
       "accepted_offer_count": 2,
       "candidates_reviewed": 11,
-      "duration_seconds": "39.23289",
+      "duration_seconds": "11.248926",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1578,7 +1578,7 @@
       "status": "completed",
       "accepted_offer_count": 2,
       "candidates_reviewed": 3,
-      "duration_seconds": "14.047338",
+      "duration_seconds": "4.834549",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1591,11 +1591,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 5,
-      "duration_seconds": "35.566612",
+      "duration_seconds": "27.235583",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 5: Ozone product page did not expose exactly one Product/Offer binding for its visible heading and page URL",
       "last_successful_scan_at_utc": "2026-08-25T17:46:09.208826Z",
-      "consecutive_comparable_failures": 53,
+      "consecutive_comparable_failures": 54,
       "needs_diagnosis": true
     },
     {
@@ -1604,7 +1604,7 @@
       "status": "blocked",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "0.464296",
+      "duration_seconds": "0.456919",
       "failure_code": "blocked_access_denied",
       "failure_message": "HTTP 403",
       "last_successful_scan_at_utc": "2026-08-22T05:41:37.913030Z",
@@ -1617,7 +1617,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 10,
-      "duration_seconds": "14.667401",
+      "duration_seconds": "13.139787",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1630,7 +1630,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 8,
-      "duration_seconds": "21.309923",
+      "duration_seconds": "24.478283",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1643,7 +1643,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "8.964476",
+      "duration_seconds": "8.402121",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1656,7 +1656,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "15.8034",
+      "duration_seconds": "13.852333",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1669,7 +1669,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 3,
-      "duration_seconds": "17.942884",
+      "duration_seconds": "14.373656",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1682,7 +1682,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 4,
-      "duration_seconds": "5.108285",
+      "duration_seconds": "5.21485",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1695,11 +1695,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 11,
-      "duration_seconds": "16.40255",
+      "duration_seconds": "17.155057",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 11: Xtreme product page did not expose one visible external-supplier status",
       "last_successful_scan_at_utc": "2026-11-05T15:16:09.074993Z",
-      "consecutive_comparable_failures": 17,
+      "consecutive_comparable_failures": 18,
       "needs_diagnosis": true
     },
     {
@@ -1708,7 +1708,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 5,
-      "duration_seconds": "46.853889",
+      "duration_seconds": "46.456128",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1721,7 +1721,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "6.471169",
+      "duration_seconds": "13.928833",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1734,7 +1734,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 9,
-      "duration_seconds": "23.821723",
+      "duration_seconds": "23.466615",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1747,7 +1747,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "6.491989",
+      "duration_seconds": "6.406604",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1760,7 +1760,7 @@
       "status": "completed",
       "accepted_offer_count": 2,
       "candidates_reviewed": 3,
-      "duration_seconds": "7.912019",
+      "duration_seconds": "5.428141",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1773,7 +1773,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 16,
-      "duration_seconds": "94.35185",
+      "duration_seconds": "83.541425",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
