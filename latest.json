@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "selected_scan": {
-    "scan_id": "2026-12-21T23-33-01.610216Z-93f58ab544a54afc891a7fff8b58d22c",
-    "started_at_utc": "2026-12-21T23:33:01.610216Z",
-    "finished_at_utc": "2026-12-21T23:36:26.920606Z",
+    "scan_id": "2026-12-22T12-38-13.873564Z-7af40b2f2c7c4abaa44cd090eba679ed",
+    "started_at_utc": "2026-12-22T12:38:13.873564Z",
+    "finished_at_utc": "2026-12-22T12:41:46.078202Z",
     "application_version": "0.1.0",
     "application_commit": null,
     "warnings": []
@@ -14,7 +14,7 @@
     "completed_retailer_count": 19,
     "failed_retailer_count": 6,
     "blocked_retailer_count": 2,
-    "accepted_offer_count": 58,
+    "accepted_offer_count": 61,
     "cheapest_offer": {
       "retailer_id": "pic",
       "retailer_name": "PIC",
@@ -27,14 +27,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:39.232617Z",
+      "observed_at_utc": "2026-12-22T12:40:55.495894Z",
       "history": {
         "previous_price_bgn": "0.57",
         "historical_minimum_bgn": "0.57",
         "first_observed_at_utc": "2026-12-11T16:22:56.293344Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:39.232617Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:55.495894Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
       }
     },
     "offers_under_threshold": [
@@ -50,14 +50,14 @@
         "availability": "available",
         "raw_availability": "На склад\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T23:35:39.232617Z",
+        "observed_at_utc": "2026-12-22T12:40:55.495894Z",
         "history": {
           "previous_price_bgn": "0.57",
           "historical_minimum_bgn": "0.57",
           "first_observed_at_utc": "2026-12-11T16:22:56.293344Z",
-          "latest_observed_at_utc": "2026-12-21T23:35:39.232617Z",
+          "latest_observed_at_utc": "2026-12-22T12:40:55.495894Z",
           "latest_known_availability": "available",
-          "observation_count": 8
+          "observation_count": 9
         }
       },
       {
@@ -72,14 +72,14 @@
         "availability": "available",
         "raw_availability": "Налично\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T23:35:40.083265Z",
+        "observed_at_utc": "2026-12-22T12:40:56.355944Z",
         "history": {
           "previous_price_bgn": "0.76",
           "historical_minimum_bgn": "0.57",
           "first_observed_at_utc": "2026-08-12T18:09:35.299707Z",
-          "latest_observed_at_utc": "2026-12-21T23:35:40.083265Z",
+          "latest_observed_at_utc": "2026-12-22T12:40:56.355944Z",
           "latest_known_availability": "available",
-          "observation_count": 55
+          "observation_count": 56
         }
       },
       {
@@ -94,14 +94,14 @@
         "availability": "available",
         "raw_availability": "Налично\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T23:35:40.882305Z",
+        "observed_at_utc": "2026-12-22T12:40:57.077629Z",
         "history": {
           "previous_price_bgn": "1.15",
           "historical_minimum_bgn": "0.76",
           "first_observed_at_utc": "2026-11-20T16:53:59.803745Z",
-          "latest_observed_at_utc": "2026-12-21T23:35:40.882305Z",
+          "latest_observed_at_utc": "2026-12-22T12:40:57.077629Z",
           "latest_known_availability": "available",
-          "observation_count": 17
+          "observation_count": 18
         }
       },
       {
@@ -116,14 +116,14 @@
         "availability": "available",
         "raw_availability": "На склад\nIn stock\nenabled purchase action",
         "is_ventus_2x": false,
-        "observed_at_utc": "2026-12-21T23:35:41.823164Z",
+        "observed_at_utc": "2026-12-22T12:40:57.850626Z",
         "history": {
           "previous_price_bgn": "1.15",
           "historical_minimum_bgn": "0.96",
           "first_observed_at_utc": "2026-10-27T21:20:56.120476Z",
-          "latest_observed_at_utc": "2026-12-21T23:35:41.823164Z",
+          "latest_observed_at_utc": "2026-12-22T12:40:57.850626Z",
           "latest_known_availability": "available",
-          "observation_count": 20
+          "observation_count": 21
         }
       }
     ],
@@ -139,14 +139,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:34:58.677174Z",
+      "observed_at_utc": "2026-12-22T12:40:15.244203Z",
       "history": {
         "previous_price_bgn": "1771.98",
         "historical_minimum_bgn": "1619.99",
         "first_observed_at_utc": "2026-10-17T12:39:52.724709Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:58.677174Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:15.244203Z",
         "latest_known_availability": "available",
-        "observation_count": 42
+        "observation_count": 43
       }
     }
   },
@@ -163,14 +163,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:39.232617Z",
+      "observed_at_utc": "2026-12-22T12:40:55.495894Z",
       "history": {
         "previous_price_bgn": "0.57",
         "historical_minimum_bgn": "0.57",
         "first_observed_at_utc": "2026-12-11T16:22:56.293344Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:39.232617Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:55.495894Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
       }
     },
     {
@@ -185,14 +185,14 @@
       "availability": "available",
       "raw_availability": "Налично\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:40.083265Z",
+      "observed_at_utc": "2026-12-22T12:40:56.355944Z",
       "history": {
         "previous_price_bgn": "0.76",
         "historical_minimum_bgn": "0.57",
         "first_observed_at_utc": "2026-08-12T18:09:35.299707Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:40.083265Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:56.355944Z",
         "latest_known_availability": "available",
-        "observation_count": 55
+        "observation_count": 56
       }
     },
     {
@@ -207,14 +207,14 @@
       "availability": "available",
       "raw_availability": "Налично\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:40.882305Z",
+      "observed_at_utc": "2026-12-22T12:40:57.077629Z",
       "history": {
         "previous_price_bgn": "1.15",
         "historical_minimum_bgn": "0.76",
         "first_observed_at_utc": "2026-11-20T16:53:59.803745Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:40.882305Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:57.077629Z",
         "latest_known_availability": "available",
-        "observation_count": 17
+        "observation_count": 18
       }
     },
     {
@@ -229,14 +229,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:41.823164Z",
+      "observed_at_utc": "2026-12-22T12:40:57.850626Z",
       "history": {
         "previous_price_bgn": "1.15",
         "historical_minimum_bgn": "0.96",
         "first_observed_at_utc": "2026-10-27T21:20:56.120476Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:41.823164Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:57.850626Z",
         "latest_known_availability": "available",
-        "observation_count": 20
+        "observation_count": 21
       }
     },
     {
@@ -251,14 +251,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:10.928877Z",
+      "observed_at_utc": "2026-12-22T12:39:37.257851Z",
       "history": {
         "previous_price_bgn": "1699.62",
         "historical_minimum_bgn": "1623.32",
         "first_observed_at_utc": "2026-08-15T05:41:20.381189Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:10.928877Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:37.257851Z",
         "latest_known_availability": "available",
-        "observation_count": 17
+        "observation_count": 18
       }
     },
     {
@@ -273,14 +273,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:34:58.677174Z",
+      "observed_at_utc": "2026-12-22T12:40:15.244203Z",
       "history": {
         "previous_price_bgn": "1771.98",
         "historical_minimum_bgn": "1619.99",
         "first_observed_at_utc": "2026-10-17T12:39:52.724709Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:58.677174Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:15.244203Z",
         "latest_known_availability": "available",
-        "observation_count": 42
+        "observation_count": 43
       }
     },
     {
@@ -295,36 +295,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:11.938139Z",
+      "observed_at_utc": "2026-12-22T12:39:38.563218Z",
       "history": {
         "previous_price_bgn": "1797.41",
         "historical_minimum_bgn": "1378.84",
         "first_observed_at_utc": "2026-08-07T05:28:56.761735Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:11.938139Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:38.563218Z",
         "latest_known_availability": "available",
-        "observation_count": 76
-      }
-    },
-    {
-      "retailer_id": "vario",
-      "retailer_name": "Vario",
-      "product_key": "vario:canonical-url:https://www.vario.bg/gigabyte-geforce-rtx-5060-ti-eagle-oc-16g-gv-n506teagle-oc-16gd",
-      "title": "ВИДЕО КАРТА GIGABYTE GEFORCE RTX 5060 TI EAGLE OC 16G GV-N506TEAGLE OC-16GD",
-      "product_url": "https://www.vario.bg/gigabyte-geforce-rtx-5060-ti-eagle-oc-16g-gv-n506teagle-oc-16gd",
-      "sku": null,
-      "price_bgn": "1797.99",
-      "raw_price": "ЦЕНА: 1,798.00ЛВ. / € 919.30",
-      "availability": "available",
-      "raw_availability": "НАЛИЧЕН\n1 седмица?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
-      "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:59.609082Z",
-      "history": {
-        "previous_price_bgn": "1797.99",
-        "historical_minimum_bgn": "1108.00",
-        "first_observed_at_utc": "2026-08-07T20:36:05.565458Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:59.609082Z",
-        "latest_known_availability": "available",
-        "observation_count": 61
+        "observation_count": 77
       }
     },
     {
@@ -339,14 +317,14 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:34:12.412460Z",
+      "observed_at_utc": "2026-12-22T12:39:39.174452Z",
       "history": {
         "previous_price_bgn": "1815.01",
         "historical_minimum_bgn": "1680.04",
         "first_observed_at_utc": "2026-10-19T21:33:15.005612Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:12.412460Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:39.174452Z",
         "latest_known_availability": "available",
-        "observation_count": 34
+        "observation_count": 35
       }
     },
     {
@@ -361,14 +339,14 @@
       "availability": "available",
       "raw_availability": "Цена: 929,98 €\n На склад Код: 81433\nInStock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:33:13.275505Z",
+      "observed_at_utc": "2026-12-22T12:38:24.994912Z",
       "history": {
         "previous_price_bgn": "1818.88",
         "historical_minimum_bgn": "1443.17",
         "first_observed_at_utc": "2026-08-06T09:40:06.863400Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:13.275505Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:24.994912Z",
         "latest_known_availability": "available",
-        "observation_count": 55
+        "observation_count": 56
       }
     },
     {
@@ -383,14 +361,14 @@
       "availability": "available",
       "raw_availability": "Цена: 929,98 €\n На склад Код: 81546\nInStock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:13.476070Z",
+      "observed_at_utc": "2026-12-22T12:38:25.303684Z",
       "history": {
         "previous_price_bgn": "1818.88",
         "historical_minimum_bgn": "1345.53",
         "first_observed_at_utc": "2026-08-06T09:40:06.343055Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:13.476070Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:25.303684Z",
         "latest_known_availability": "available",
-        "observation_count": 38
+        "observation_count": 39
       }
     },
     {
@@ -405,14 +383,36 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:36:13.361912Z",
+      "observed_at_utc": "2026-12-22T12:41:32.162722Z",
       "history": {
         "previous_price_bgn": "1819.39",
         "historical_minimum_bgn": "1374.95",
         "first_observed_at_utc": "2026-08-07T20:37:03.730677Z",
-        "latest_observed_at_utc": "2026-12-21T23:36:13.361912Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:32.162722Z",
         "latest_known_availability": "available",
-        "observation_count": 92
+        "observation_count": 93
+      }
+    },
+    {
+      "retailer_id": "cybertrade",
+      "retailer_name": "Cybertrade",
+      "product_key": "cybertrade:sku:81536",
+      "title": "Видео карта MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS",
+      "product_url": "https://cybertrade.bg/hardware/graphics-cards/msi-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-912-v535-003-81536",
+      "sku": "81536",
+      "price_bgn": "1826.71",
+      "raw_price": "933,98 €",
+      "availability": "available",
+      "raw_availability": "Цена: 933,98 €\n На склад Код: 81536\nInStock",
+      "is_ventus_2x": false,
+      "observed_at_utc": "2026-12-22T12:38:25.536448Z",
+      "history": {
+        "previous_price_bgn": "1828.66",
+        "historical_minimum_bgn": "1407.26",
+        "first_observed_at_utc": "2026-08-06T09:40:06.630102Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:25.536448Z",
+        "latest_known_availability": "available",
+        "observation_count": 109
       }
     },
     {
@@ -427,36 +427,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:00.108983Z",
+      "observed_at_utc": "2026-12-22T12:40:15.759330Z",
       "history": {
         "previous_price_bgn": "1828.00",
         "historical_minimum_bgn": "1531.98",
         "first_observed_at_utc": "2026-08-12T14:02:46.097651Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:00.108983Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:15.759330Z",
         "latest_known_availability": "available",
-        "observation_count": 73
-      }
-    },
-    {
-      "retailer_id": "cybertrade",
-      "retailer_name": "Cybertrade",
-      "product_key": "cybertrade:sku:81536",
-      "title": "Видео карта MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS",
-      "product_url": "https://cybertrade.bg/hardware/graphics-cards/msi-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-912-v535-003-81536",
-      "sku": "81536",
-      "price_bgn": "1828.66",
-      "raw_price": "934,98 €",
-      "availability": "available",
-      "raw_availability": "Цена: 934,98 €\n На склад Код: 81536\nInStock",
-      "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:13.667998Z",
-      "history": {
-        "previous_price_bgn": "1828.66",
-        "historical_minimum_bgn": "1407.26",
-        "first_observed_at_utc": "2026-08-06T09:40:06.630102Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:13.667998Z",
-        "latest_known_availability": "available",
-        "observation_count": 108
+        "observation_count": 74
       }
     },
     {
@@ -471,14 +449,58 @@
       "availability": "available",
       "raw_availability": "Наличен в склад, поръчай онлайн или за магазин\nДоставка за 3.99€   !\nЗА ПОРЪЧКИ: 0700 20 810\nНаправи запитване ›\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:13.626595Z",
+      "observed_at_utc": "2026-12-22T12:39:40.247218Z",
       "history": {
         "previous_price_bgn": "1836.52",
         "historical_minimum_bgn": "1457.07",
         "first_observed_at_utc": "2026-08-12T12:29:59.151348Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:13.626595Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:40.247218Z",
         "latest_known_availability": "available",
-        "observation_count": 30
+        "observation_count": 31
+      }
+    },
+    {
+      "retailer_id": "vario",
+      "retailer_name": "Vario",
+      "product_key": "vario:sku:4710562245189",
+      "title": "PALIT GEFORCE RTX 5060 TI INFINITY 3 – 16GB GDDR7, DLSS 4.0, ЕФЕКТИВНО ТРИВЕНТИЛАТОРНО ОХЛАЖДАНЕ, ИЗЧИСТЕН ДИЗАЙН",
+      "product_url": "https://www.vario.bg/palit-geforce-rtx-5060-ti-infinity-3-ne7506t019t1-gb2061s",
+      "sku": "4710562245189",
+      "price_bgn": "1837.99",
+      "raw_price": "ЦЕНА: 1,838.00ЛВ. / € 939.75",
+      "availability": "available",
+      "raw_availability": "НАЛИЧЕН\n1-3 работни дни?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
+      "is_ventus_2x": false,
+      "observed_at_utc": "2026-12-22T12:40:16.244847Z",
+      "history": {
+        "previous_price_bgn": "1654.98",
+        "historical_minimum_bgn": "1654.98",
+        "first_observed_at_utc": "2026-10-19T10:49:12.300364Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:16.244847Z",
+        "latest_known_availability": "available",
+        "observation_count": 32
+      }
+    },
+    {
+      "retailer_id": "vario",
+      "retailer_name": "Vario",
+      "product_key": "vario:sku:8886307700681",
+      "title": "INNO3D GEFORCE RTX 5060 TI TWIN X2 OC N506T2-16D7X-191073N",
+      "product_url": "https://www.vario.bg/inno3d-geforce-rtx-5060-ti-twin-x2-oc-n506t2-16d7x-191073n",
+      "sku": "8886307700681",
+      "price_bgn": "1844.99",
+      "raw_price": "ЦЕНА: 1,845.00ЛВ. / € 943.33",
+      "availability": "available",
+      "raw_availability": "НАЛИЧЕН\n1 седмица?\n100% Безплатна доставка\nIn stock\nenabled purchase action",
+      "is_ventus_2x": false,
+      "observed_at_utc": "2026-12-22T12:40:16.652075Z",
+      "history": {
+        "previous_price_bgn": "1457.00",
+        "historical_minimum_bgn": "1457.00",
+        "first_observed_at_utc": "2026-08-09T05:59:00.248571Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:16.652075Z",
+        "latest_known_availability": "available",
+        "observation_count": 29
       }
     },
     {
@@ -493,14 +515,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:55.776237Z",
+      "observed_at_utc": "2026-12-22T12:41:15.674076Z",
       "history": {
         "previous_price_bgn": "1845.68",
         "historical_minimum_bgn": "1685.93",
         "first_observed_at_utc": "2026-08-25T17:47:32.823222Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:55.776237Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:15.674076Z",
         "latest_known_availability": "available",
-        "observation_count": 22
+        "observation_count": 23
       }
     },
     {
@@ -510,19 +532,41 @@
       "title": "MSI RTX 5060 TI 16G VENTUS 2X OC PLUS",
       "product_url": "https://thx.bg/msi-rtx-5060-ti-16g-ventus-2x-oc-plus",
       "sku": "G506T-16V2CP | 4711377334471",
-      "price_bgn": "1849.41",
-      "raw_price": "945.59\nEUR",
+      "price_bgn": "1848.22",
+      "raw_price": "944.98\nEUR",
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:34:37.483969Z",
+      "observed_at_utc": "2026-12-22T12:40:03.157413Z",
       "history": {
         "previous_price_bgn": "1849.41",
         "historical_minimum_bgn": "1461.04",
         "first_observed_at_utc": "2026-08-07T20:36:01.633944Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:37.483969Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:03.157413Z",
         "latest_known_availability": "available",
-        "observation_count": 75
+        "observation_count": 76
+      }
+    },
+    {
+      "retailer_id": "pro-bg",
+      "retailer_name": "PRO-BG",
+      "product_key": "pro-bg:sku:msi-rtx5060ti-16g-ventus-2x-oc-plus",
+      "title": "MSI Video Card NVIDIA GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS, 16GB GDDR7, 128-bit, 2602 MHz Boost, 4608 CUDA Cores, PCIe 5.0 (x8), 3x DP 2.1b, HDMI 2.1b, RAY TRACING, Dual Fan, 180W TDP, 8-pin PCIe Power, G-SYNC, 2-Slot, 3Y",
+      "product_url": "https://www.pro-bg.com/product/Videocard/Videocard-MSI-RTX5060TI-16-VENTU-2X-OC--4711377334471--912-V535-005_363228.html",
+      "sku": "MSI-RTX5060TI-16G-VENTUS-2X-OC-PLUS",
+      "price_bgn": "1855.55",
+      "raw_price": "1855.55 лв.\n948.73 €\n\n\nКупи с\nЦена с включена доставка!",
+      "availability": "available",
+      "raw_availability": "в склад.\nвъншен склад",
+      "is_ventus_2x": true,
+      "observed_at_utc": "2026-12-22T12:39:52.278645Z",
+      "history": {
+        "previous_price_bgn": "1798.29",
+        "historical_minimum_bgn": "1465.44",
+        "first_observed_at_utc": "2026-08-06T06:30:19.549786Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:52.278645Z",
+        "latest_known_availability": "available",
+        "observation_count": 39
       }
     },
     {
@@ -532,19 +576,19 @@
       "title": "MSI RTX 5060 TI 16G SHADOW 2X OC PLUS",
       "product_url": "https://thx.bg/msi-rtx-5060-ti-16g-shadow-2x-oc-plus",
       "sku": "G506T-16S2CP | 4711377334433",
-      "price_bgn": "1859.74",
-      "raw_price": "950.87\nEUR",
+      "price_bgn": "1858.51",
+      "raw_price": "950.24\nEUR",
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:38.546212Z",
+      "observed_at_utc": "2026-12-22T12:40:04.174891Z",
       "history": {
         "previous_price_bgn": "1859.74",
         "historical_minimum_bgn": "1426.70",
         "first_observed_at_utc": "2026-08-07T20:36:00.599600Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:38.546212Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:04.174891Z",
         "latest_known_availability": "available",
-        "observation_count": 98
+        "observation_count": 99
       }
     },
     {
@@ -554,19 +598,19 @@
       "title": "ASUS DUAL RTX 5060 TI 16GB OC",
       "product_url": "https://thx.bg/asus-dual-rtx-5060-ti-16gb-oc",
       "sku": "DUAL-RTX5060TI-O16G | 90YV0MH0-M0NA00 | 4711387994306",
-      "price_bgn": "1860.50",
-      "raw_price": "951.26\nEUR",
+      "price_bgn": "1859.29",
+      "raw_price": "950.64\nEUR",
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:39.641459Z",
+      "observed_at_utc": "2026-12-22T12:40:05.417192Z",
       "history": {
         "previous_price_bgn": "1860.50",
         "historical_minimum_bgn": "1359.26",
         "first_observed_at_utc": "2026-08-11T18:08:45.643773Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:39.641459Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:05.417192Z",
         "latest_known_availability": "available",
-        "observation_count": 43
+        "observation_count": 44
       }
     },
     {
@@ -581,14 +625,36 @@
       "availability": "available",
       "raw_availability": "Цена: 951,98 €\n На склад Код: 83093\nInStock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:13.892590Z",
+      "observed_at_utc": "2026-12-22T12:38:25.837823Z",
       "history": {
         "previous_price_bgn": "1861.91",
         "historical_minimum_bgn": "1854.09",
         "first_observed_at_utc": "2026-11-20T16:50:13.813561Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:13.892590Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:25.837823Z",
         "latest_known_availability": "available",
-        "observation_count": 16
+        "observation_count": 17
+      }
+    },
+    {
+      "retailer_id": "pro-bg",
+      "retailer_name": "PRO-BG",
+      "product_key": "pro-bg:sku:msi-rtx5060ti-16g-shadow-2x-oc-plus",
+      "title": "MSI Video Card NVIDIA GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS, 16GB GDDR7, 128-bit, 2602 MHz Boost, 4608 CUDA Cores, PCIe 5.0 (x8), 3x DP 2.1b, HDMI 2.1b, RAY TRACING, Dual Fan, 180W TDP, 8-pin PCIe Power, G-SYNC, 2-Slot, 3Y",
+      "product_url": "https://www.pro-bg.com/product/Videocard/Videocard-MSI-RTX5060TI-16-SHADOW-2X-OC-4711377334433--912-V535-003_364310.html",
+      "sku": "MSI-RTX5060TI-16G-SHADOW-2X-OC-PLUS",
+      "price_bgn": "1865.90",
+      "raw_price": "1865.89 лв.\n954.02 €\n\n\nКупи с\nЦена с включена доставка!",
+      "availability": "available",
+      "raw_availability": "в склад.\nвъншен склад",
+      "is_ventus_2x": false,
+      "observed_at_utc": "2026-12-22T12:39:53.060323Z",
+      "history": {
+        "previous_price_bgn": "1808.32",
+        "historical_minimum_bgn": "1430.99",
+        "first_observed_at_utc": "2026-08-06T06:30:18.940726Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:53.060323Z",
+        "latest_known_availability": "available",
+        "observation_count": 35
       }
     },
     {
@@ -603,14 +669,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧЕН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:40.649043Z",
+      "observed_at_utc": "2026-12-22T12:40:06.479768Z",
       "history": {
         "previous_price_bgn": "1867.70",
         "historical_minimum_bgn": "1867.70",
         "first_observed_at_utc": "2026-12-11T16:21:49.927364Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:40.649043Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:06.479768Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
       }
     },
     {
@@ -625,14 +691,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:36:08.911062Z",
+      "observed_at_utc": "2026-12-22T12:41:28.301011Z",
       "history": {
         "previous_price_bgn": "1875.72",
         "historical_minimum_bgn": "1527.50",
         "first_observed_at_utc": "2026-08-07T20:37:00.087245Z",
-        "latest_observed_at_utc": "2026-12-21T23:36:08.911062Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:28.301011Z",
         "latest_known_availability": "available",
-        "observation_count": 76
+        "observation_count": 77
       }
     },
     {
@@ -642,19 +708,19 @@
       "title": "Видео карта MSI RTX 5060 TI SHADOW 2X OC+ 16GB",
       "product_url": "https://pimpmypc.tech/msi-rtx5060ti-16-shadow-2x-oc-23039",
       "sku": "4711377334433 / 912-V535-003",
-      "price_bgn": "1902.04",
-      "raw_price": "972.50\n \n€",
+      "price_bgn": "1901.99",
+      "raw_price": "972.47\n \n€",
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:30.169417Z",
+      "observed_at_utc": "2026-12-22T12:40:45.771431Z",
       "history": {
         "previous_price_bgn": "1902.04",
         "historical_minimum_bgn": "1459.13",
         "first_observed_at_utc": "2026-08-07T20:36:36.341903Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:30.169417Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:45.771431Z",
         "latest_known_availability": "available",
-        "observation_count": 83
+        "observation_count": 84
       }
     },
     {
@@ -664,19 +730,19 @@
       "title": "Видео карта ASUS DUAL RTX 5060 TI OC 16GB GDDR7",
       "product_url": "https://pimpmypc.tech/video-karta-asus-dual-rtx-5060-ti-oc-16gb-gddr7-23012",
       "sku": "90YV0MH0-M0NA00",
-      "price_bgn": "1906.25",
-      "raw_price": "974.65\n \n€",
+      "price_bgn": "1906.23",
+      "raw_price": "974.64\n \n€",
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:30.732322Z",
+      "observed_at_utc": "2026-12-22T12:40:46.491966Z",
       "history": {
         "previous_price_bgn": "1906.25",
         "historical_minimum_bgn": "1392.67",
         "first_observed_at_utc": "2026-08-12T12:31:26.291540Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:30.732322Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:46.491966Z",
         "latest_known_availability": "available",
-        "observation_count": 30
+        "observation_count": 31
       }
     },
     {
@@ -691,14 +757,14 @@
       "availability": "available",
       "raw_availability": "In stock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:33:44.308179Z",
+      "observed_at_utc": "2026-12-22T12:38:58.969825Z",
       "history": {
         "previous_price_bgn": "1919.59",
         "historical_minimum_bgn": "1493.61",
         "first_observed_at_utc": "2026-08-05T15:54:32.932939Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:44.308179Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:58.969825Z",
         "latest_known_availability": "available",
-        "observation_count": 59
+        "observation_count": 60
       }
     },
     {
@@ -708,19 +774,19 @@
       "title": "Видео карта MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS, 16GB GDDR7, 128-bit, HDMI, 3xDP - 912-V535-005",
       "product_url": "https://www.technomall.bg/product/159205/video-karta-msi-geforce-rtx-5060-ti-16g-ventus-2x-oc-plus-16gb-gddr7-128-bit-hdmi-3xdp-912-v535-005.html",
       "sku": "912-V535-005",
-      "price_bgn": "1938.23",
-      "raw_price": "€991.00",
+      "price_bgn": "1936.27",
+      "raw_price": "€990.00",
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:34:31.740365Z",
+      "observed_at_utc": "2026-12-22T12:39:57.658769Z",
       "history": {
         "previous_price_bgn": "1938.23",
         "historical_minimum_bgn": "1531.41",
         "first_observed_at_utc": "2026-08-07T08:05:52.374240Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:31.740365Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:57.658769Z",
         "latest_known_availability": "available",
-        "observation_count": 28
+        "observation_count": 29
       }
     },
     {
@@ -735,14 +801,14 @@
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност: във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:43.543774Z",
+      "observed_at_utc": "2026-12-22T12:40:59.845278Z",
       "history": {
         "previous_price_bgn": "1940.18",
         "historical_minimum_bgn": "1940.18",
         "first_observed_at_utc": "2026-11-20T16:54:12.204952Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:43.543774Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:59.845278Z",
         "latest_known_availability": "available",
-        "observation_count": 17
+        "observation_count": 18
       }
     },
     {
@@ -757,14 +823,14 @@
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:31.306600Z",
+      "observed_at_utc": "2026-12-22T12:40:47.243044Z",
       "history": {
         "previous_price_bgn": "1943.45",
         "historical_minimum_bgn": "1943.45",
         "first_observed_at_utc": "2026-11-22T22:29:33.659282Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:31.306600Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:47.243044Z",
         "latest_known_availability": "available",
-        "observation_count": 11
+        "observation_count": 12
       }
     },
     {
@@ -774,19 +840,19 @@
       "title": "Видео карта MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS, 16GB GDDR7, 128-bit, HDMI, 3xDP - 912-V535-003",
       "product_url": "https://www.technomall.bg/product/134219/video-karta-msi-geforce-rtx-5060-ti-16g-shadow-2x-oc-plus-16gb-gddr7-128-bit-hdmi-3xdp-912-v535-003.html",
       "sku": "912-V535-003",
-      "price_bgn": "1948.01",
-      "raw_price": "€996.00",
+      "price_bgn": "1946.05",
+      "raw_price": "€995.00",
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:32.668968Z",
+      "observed_at_utc": "2026-12-22T12:39:58.741752Z",
       "history": {
         "previous_price_bgn": "1948.01",
         "historical_minimum_bgn": "1494.25",
         "first_observed_at_utc": "2026-08-07T08:05:51.635021Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:32.668968Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:58.741752Z",
         "latest_known_availability": "available",
-        "observation_count": 49
+        "observation_count": 50
       }
     },
     {
@@ -801,14 +867,14 @@
       "availability": "available",
       "raw_availability": "външен склад\nДоставяме продукта от 2 до 5 дни след заявка!",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:26.497098Z",
+      "observed_at_utc": "2026-12-22T12:39:54.776226Z",
       "history": {
         "previous_price_bgn": "1951.49",
         "historical_minimum_bgn": "1898.15",
         "first_observed_at_utc": "2026-10-17T12:39:18.310680Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:26.497098Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:54.776226Z",
         "latest_known_availability": "available",
-        "observation_count": 25
+        "observation_count": 26
       }
     },
     {
@@ -823,14 +889,14 @@
       "availability": "available",
       "raw_availability": "In stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:44.815859Z",
+      "observed_at_utc": "2026-12-22T12:38:59.630840Z",
       "history": {
         "previous_price_bgn": "1953.85",
         "historical_minimum_bgn": "1953.85",
         "first_observed_at_utc": "2026-12-21T18:52:45.605374Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:44.815859Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:59.630840Z",
         "latest_known_availability": "available",
-        "observation_count": 3
+        "observation_count": 4
       }
     },
     {
@@ -845,14 +911,14 @@
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:33.477110Z",
+      "observed_at_utc": "2026-12-22T12:39:59.538815Z",
       "history": {
         "previous_price_bgn": "1953.87",
         "historical_minimum_bgn": "1953.87",
         "first_observed_at_utc": "2026-11-12T16:35:53.822362Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:33.477110Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:59.538815Z",
         "latest_known_availability": "available",
-        "observation_count": 5
+        "observation_count": 6
       }
     },
     {
@@ -867,14 +933,14 @@
       "availability": "available",
       "raw_availability": "КУПИ ОНЛАЙН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:22.074912Z",
+      "observed_at_utc": "2026-12-22T12:40:37.111051Z",
       "history": {
         "previous_price_bgn": "1953.87",
         "historical_minimum_bgn": "1406.24",
         "first_observed_at_utc": "2026-08-05T20:02:09.250825Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:22.074912Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:37.111051Z",
         "latest_known_availability": "available",
-        "observation_count": 78
+        "observation_count": 79
       }
     },
     {
@@ -889,36 +955,14 @@
       "availability": "available",
       "raw_availability": "In stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:45.385776Z",
+      "observed_at_utc": "2026-12-22T12:39:00.182586Z",
       "history": {
         "previous_price_bgn": "1954.97",
         "historical_minimum_bgn": "1954.97",
         "first_observed_at_utc": "2026-12-21T18:52:46.886732Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:45.385776Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:00.182586Z",
         "latest_known_availability": "available",
-        "observation_count": 3
-      }
-    },
-    {
-      "retailer_id": "pro-bg",
-      "retailer_name": "PRO-BG",
-      "product_key": "pro-bg:sku:n506t3-16d7x-191073l",
-      "title": "RTX 5060 Ti 16GB Inno3D Twin X3 OC GDDR7 3 Fan",
-      "product_url": "https://www.pro-bg.com/product/Videocard/Inno3D-RTX-5060-Ti-16GB-Inno3D-Twin-X3-OC-GDDR7-3-Fan_374954.html",
-      "sku": "N506T3-16D7X-191073L",
-      "price_bgn": "1962.28",
-      "raw_price": "1962.28 лв.\n1003.30 €\n\n\nКупи с\nЦена с включена доставка!",
-      "availability": "available",
-      "raw_availability": "външен склад\nДоставяме продукта от 2 до 5 дни след заявка!",
-      "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:27.144260Z",
-      "history": {
-        "previous_price_bgn": "1962.28",
-        "historical_minimum_bgn": "1962.28",
-        "first_observed_at_utc": "2026-10-23T10:05:02.519910Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:27.144260Z",
-        "latest_known_availability": "available",
-        "observation_count": 14
+        "observation_count": 4
       }
     },
     {
@@ -933,14 +977,14 @@
       "availability": "available",
       "raw_availability": "Централен склад: В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:57.484572Z",
+      "observed_at_utc": "2026-12-22T12:41:17.854415Z",
       "history": {
         "previous_price_bgn": "1963.97",
         "historical_minimum_bgn": "1396.46",
         "first_observed_at_utc": "2026-08-07T20:36:58.138341Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:57.484572Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:17.854415Z",
         "latest_known_availability": "available",
-        "observation_count": 41
+        "observation_count": 42
       }
     },
     {
@@ -955,14 +999,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:33:38.014738Z",
+      "observed_at_utc": "2026-12-22T12:38:52.027396Z",
       "history": {
         "previous_price_bgn": "1969.52",
         "historical_minimum_bgn": "1556.84",
         "first_observed_at_utc": "2026-08-06T12:56:09.581850Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:38.014738Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:52.027396Z",
         "latest_known_availability": "available",
-        "observation_count": 54
+        "observation_count": 55
       }
     },
     {
@@ -972,19 +1016,19 @@
       "title": "Видео карта MSI Nvidia GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS, 16GB GDDR7, 128bit",
       "product_url": "https://www.ioncomputers.bg/product/57377/msi-rtx5060ti-16-ventus-2x-oc-912-v535-005.html",
       "sku": "RTX_5060_TI_16G_VENTUS_2X_OC_PLUS",
-      "price_bgn": "1971.48",
-      "raw_price": "Цена:\n1008,00 €\nЦената е с включен ДДС.",
+      "price_bgn": "1969.52",
+      "raw_price": "Цена:\n1007,00 €\nЦената е с включен ДДС.",
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност: във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": true,
-      "observed_at_utc": "2026-12-21T23:35:44.299796Z",
+      "observed_at_utc": "2026-12-22T12:41:00.704471Z",
       "history": {
         "previous_price_bgn": "1971.48",
         "historical_minimum_bgn": "1556.84",
         "first_observed_at_utc": "2026-08-07T20:36:48.888879Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:44.299796Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:00.704471Z",
         "latest_known_availability": "available",
-        "observation_count": 62
+        "observation_count": 63
       }
     },
     {
@@ -994,19 +1038,19 @@
       "title": "Видео карта PALIT RTX 5060TI INFINITY 3 OC 16GB",
       "product_url": "https://pimpmypc.tech/palit-rtx5060ti-infini-3-oc-16-19651",
       "sku": "RTX5060TI INFINITI 3 OC 16GB / NE7506TS19T1-GB2061S",
-      "price_bgn": "1971.63",
-      "raw_price": "1008.08\n \n€",
+      "price_bgn": "1971.59",
+      "raw_price": "1008.06\n \n€",
       "availability": "available",
       "raw_availability": "На склад - доставка от 1 до 3 работни дни\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:31.834607Z",
+      "observed_at_utc": "2026-12-22T12:40:47.966491Z",
       "history": {
         "previous_price_bgn": "1971.63",
         "historical_minimum_bgn": "1623.12",
         "first_observed_at_utc": "2026-08-12T18:09:13.796314Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:31.834607Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:47.966491Z",
         "latest_known_availability": "available",
-        "observation_count": 71
+        "observation_count": 72
       }
     },
     {
@@ -1021,14 +1065,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:35.811015Z",
+      "observed_at_utc": "2026-12-22T12:38:48.731371Z",
       "history": {
         "previous_price_bgn": "1981.26",
         "historical_minimum_bgn": "1519.68",
         "first_observed_at_utc": "2026-08-06T12:56:08.107528Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:35.811015Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:48.731371Z",
         "latest_known_availability": "available",
-        "observation_count": 102
+        "observation_count": 103
       }
     },
     {
@@ -1043,14 +1087,14 @@
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност: във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:44.988260Z",
+      "observed_at_utc": "2026-12-22T12:41:02.812235Z",
       "history": {
         "previous_price_bgn": "1981.26",
         "historical_minimum_bgn": "1521.64",
         "first_observed_at_utc": "2026-08-07T20:36:48.284293Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:44.988260Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:02.812235Z",
         "latest_known_availability": "available",
-        "observation_count": 92
+        "observation_count": 93
       }
     },
     {
@@ -1065,14 +1109,14 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:36.280724Z",
+      "observed_at_utc": "2026-12-22T12:38:49.188821Z",
       "history": {
         "previous_price_bgn": "1985.17",
         "historical_minimum_bgn": "1425.80",
         "first_observed_at_utc": "2026-08-06T12:56:11.289893Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:36.280724Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:49.188821Z",
         "latest_known_availability": "available",
-        "observation_count": 23
+        "observation_count": 24
       }
     },
     {
@@ -1082,41 +1126,41 @@
       "title": "Видео карта Asus Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition, 128bit - DUAL-RTX5060TI-O16G",
       "product_url": "https://www.ioncomputers.bg/product/57409/video-karta-asus-dual-geforce-rtx-5060-ti-16gb-gddr7-oc-edition-128bit-dual-rtx5060ti-o16g.html",
       "sku": "90YV0MH0-M0NA00",
-      "price_bgn": "1987.12",
-      "raw_price": "Цена:\n1016,00 €\nЦената е с включен ДДС.",
+      "price_bgn": "1985.17",
+      "raw_price": "Цена:\n1015,00 €\nЦената е с включен ДДС.",
       "availability": "available",
       "raw_availability": "\nProduct availability:\nНаличност във външен склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:45.712967Z",
+      "observed_at_utc": "2026-12-22T12:41:04.193437Z",
       "history": {
         "previous_price_bgn": "1987.12",
-        "historical_minimum_bgn": "1987.12",
+        "historical_minimum_bgn": "1985.17",
         "first_observed_at_utc": "2026-12-21T18:57:24.294286Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:45.712967Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:04.193437Z",
         "latest_known_availability": "available",
-        "observation_count": 3
+        "observation_count": 4
       }
     },
     {
       "retailer_id": "pro-bg",
       "retailer_name": "PRO-BG",
-      "product_key": "pro-bg:sku:n506t2-16d7x-191073n",
-      "title": "RTX 5060 Ti 16GB Inno3D Twin X2 OC GDDR7",
-      "product_url": "https://www.pro-bg.com/product/Videocard/Inno3D-RTX-5060-Ti-16GB-Inno3D-Twin-X2-OC-GDDR7_370875.html",
-      "sku": "N506T2-16D7X-191073N",
-      "price_bgn": "1989.61",
-      "raw_price": "1989.61 лв.\n1017.27 €\n\n\nКупи с\nЦена с включена доставка!",
+      "product_key": "pro-bg:sku:n506t3-16d7x-191073l",
+      "title": "RTX 5060 Ti 16GB Inno3D Twin X3 OC GDDR7 3 Fan",
+      "product_url": "https://www.pro-bg.com/product/Videocard/Inno3D-RTX-5060-Ti-16GB-Inno3D-Twin-X3-OC-GDDR7-3-Fan_374954.html",
+      "sku": "N506T3-16D7X-191073L",
+      "price_bgn": "1993.19",
+      "raw_price": "1993.19 лв.\n1019.10 €\n\n\nКупи с\nЦена с включена доставка!",
       "availability": "available",
       "raw_availability": "външен склад\nДоставяме продукта от 2 до 5 дни след заявка!",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:27.753985Z",
+      "observed_at_utc": "2026-12-22T12:39:55.410463Z",
       "history": {
-        "previous_price_bgn": "1939.75",
-        "historical_minimum_bgn": "1911.51",
-        "first_observed_at_utc": "2026-10-22T10:11:48.827086Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:27.753985Z",
+        "previous_price_bgn": "1962.28",
+        "historical_minimum_bgn": "1962.28",
+        "first_observed_at_utc": "2026-10-23T10:05:02.519910Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:55.410463Z",
         "latest_known_availability": "available",
-        "observation_count": 22
+        "observation_count": 15
       }
     },
     {
@@ -1131,14 +1175,14 @@
       "availability": "available",
       "raw_availability": "В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:51.343550Z",
+      "observed_at_utc": "2026-12-22T12:39:07.947664Z",
       "history": {
         "previous_price_bgn": "2002.77",
         "historical_minimum_bgn": "1603.78",
         "first_observed_at_utc": "2026-10-17T12:37:28.710688Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:51.343550Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:07.947664Z",
         "latest_known_availability": "available",
-        "observation_count": 38
+        "observation_count": 39
       }
     },
     {
@@ -1148,19 +1192,19 @@
       "title": "Видео карта GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 16G, 16GB GDDR7, 128 bit, HDMI, 3xDP",
       "product_url": "https://www.technomall.bg/product/181844/video-karta-gigabyte-geforce-rtx-5060-ti-windforce-max-oc-16g-16gb-gddr7-128-bit-hdmi-3xdp.html",
       "sku": "N506TWF2MAX OC-16GD 1.0",
-      "price_bgn": "2008.64",
-      "raw_price": "€1027.00",
+      "price_bgn": "2006.68",
+      "raw_price": "€1026.00",
       "availability": "available",
       "raw_availability": "НАЛИЧНО В ЦЕНТРАЛЕН СКЛАД",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:34.532082Z",
+      "observed_at_utc": "2026-12-22T12:40:00.268466Z",
       "history": {
         "previous_price_bgn": "2008.64",
-        "historical_minimum_bgn": "2008.64",
+        "historical_minimum_bgn": "2006.68",
         "first_observed_at_utc": "2026-12-21T18:55:05.175990Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:34.532082Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:00.268466Z",
         "latest_known_availability": "available",
-        "observation_count": 3
+        "observation_count": 4
       }
     },
     {
@@ -1175,36 +1219,36 @@
       "availability": "available",
       "raw_availability": "В наличност\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:51.744526Z",
+      "observed_at_utc": "2026-12-22T12:39:08.322638Z",
       "history": {
         "previous_price_bgn": "2014.50",
         "historical_minimum_bgn": "1615.52",
         "first_observed_at_utc": "2026-10-17T12:37:30.390585Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:51.744526Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:08.322638Z",
         "latest_known_availability": "available",
-        "observation_count": 13
+        "observation_count": 14
       }
     },
     {
-      "retailer_id": "pro-bg",
-      "retailer_name": "PRO-BG",
-      "product_key": "pro-bg:sku:n506t2-16d7x-191073w",
-      "title": "RTX 5060 Ti 16GB Inno3D Twin X2 OC GDDR7 white",
-      "product_url": "https://www.pro-bg.com/product/Videocard/Inno3D-RTX-5060-Ti-16GB-Inno3D-Twin-X2-OC-GDDR7-white_402714.html",
-      "sku": "N506T2-16D7X-191073W",
-      "price_bgn": "2032.13",
-      "raw_price": "2032.13 лв.\n1039.01 €\n\n\nКупи с\nЦена с включена доставка!",
+      "retailer_id": "ezona",
+      "retailer_name": "eZona",
+      "product_key": "ezona:sku:e0f6bdc4-e3de-11f1-8ecb-0ab9880948b1",
+      "title": "Видео карта GIGABYTE RTX 5060 TI WINDFORCE MAX OC 16GB GDDR7",
+      "product_url": "https://ezona.net/komponenti/video-karti/video-karta-gigabyte-rtx-5060-ti-windforce-max-oc-16gb-gddr7",
+      "sku": "e0f6bdc4-e3de-11f1-8ecb-0ab9880948b1",
+      "price_bgn": "2024.13",
+      "raw_price": "1,034.92 €",
       "availability": "available",
-      "raw_availability": "външен склад\nДоставяме продукта от 2 до 5 дни след заявка!",
+      "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:29.580008Z",
+      "observed_at_utc": "2026-12-22T12:41:07.373447Z",
       "history": {
-        "previous_price_bgn": null,
-        "historical_minimum_bgn": "2032.13",
-        "first_observed_at_utc": "2026-12-21T23:34:29.580008Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:29.580008Z",
+        "previous_price_bgn": "2005.76",
+        "historical_minimum_bgn": "1967.15",
+        "first_observed_at_utc": "2026-11-20T16:54:18.912307Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:07.373447Z",
         "latest_known_availability": "available",
-        "observation_count": 1
+        "observation_count": 15
       }
     },
     {
@@ -1219,14 +1263,36 @@
       "availability": "available",
       "raw_availability": "Налично централен склад\nIn stock",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:35.419883Z",
+      "observed_at_utc": "2026-12-22T12:38:48.226548Z",
       "history": {
         "previous_price_bgn": "2041.89",
         "historical_minimum_bgn": "2041.89",
         "first_observed_at_utc": "2026-12-21T18:52:26.427278Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:35.419883Z",
+        "latest_observed_at_utc": "2026-12-22T12:38:48.226548Z",
         "latest_known_availability": "available",
-        "observation_count": 3
+        "observation_count": 4
+      }
+    },
+    {
+      "retailer_id": "optimal-computers",
+      "retailer_name": "Optimal Computers",
+      "product_key": "optimal-computers:sku:7308ca45-e3dc-11f1-8ecb-0ab9880948b1",
+      "title": "Видео карта GIGABYTE RTX 5060 TI WINDFORCE MAX OC 16GB GDDR7",
+      "product_url": "https://optimal-computers.bg/komponenti/video-karti/video-karta-gigabyte-rtx-5060-ti-windforce-max-oc-16gb-gddr7",
+      "sku": "7308ca45-e3dc-11f1-8ecb-0ab9880948b1",
+      "price_bgn": "2049.75",
+      "raw_price": "€1048.02",
+      "availability": "available",
+      "raw_availability": "In stock\nenabled purchase action",
+      "is_ventus_2x": false,
+      "observed_at_utc": "2026-12-22T12:39:14.794354Z",
+      "history": {
+        "previous_price_bgn": "1985.56",
+        "historical_minimum_bgn": "1953.89",
+        "first_observed_at_utc": "2026-11-20T16:51:41.172875Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:14.794354Z",
+        "latest_known_availability": "available",
+        "observation_count": 15
       }
     },
     {
@@ -1241,36 +1307,14 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:48.268856Z",
+      "observed_at_utc": "2026-12-22T12:41:08.991828Z",
       "history": {
         "previous_price_bgn": "2089.86",
         "historical_minimum_bgn": "2031.05",
         "first_observed_at_utc": "2026-11-20T16:54:20.754568Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:48.268856Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:08.991828Z",
         "latest_known_availability": "available",
-        "observation_count": 12
-      }
-    },
-    {
-      "retailer_id": "optimal-computers",
-      "retailer_name": "Optimal Computers",
-      "product_key": "optimal-computers:sku:7329d6f0-e3dc-11f1-8ecb-0ab9880948b1",
-      "title": "Видео карта GIGABYTE RTX 5060 TI EAGLE MAX OC 16GB GDDR7",
-      "product_url": "https://optimal-computers.bg/komponenti/video-karti/video-karta-gigabyte-rtx-5060-ti-eagle-max-oc-16gb-gddr7",
-      "sku": "7329d6f0-e3dc-11f1-8ecb-0ab9880948b1",
-      "price_bgn": "2105.27",
-      "raw_price": "€1076.41",
-      "availability": "available",
-      "raw_availability": "In stock\nenabled purchase action",
-      "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:56.289995Z",
-      "history": {
-        "previous_price_bgn": "2105.27",
-        "historical_minimum_bgn": "2017.34",
-        "first_observed_at_utc": "2026-11-20T16:51:43.538857Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:56.289995Z",
-        "latest_known_availability": "available",
-        "observation_count": 12
+        "observation_count": 13
       }
     },
     {
@@ -1285,14 +1329,36 @@
       "availability": "available",
       "raw_availability": "На склад\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:48.662233Z",
+      "observed_at_utc": "2026-12-22T12:41:09.914908Z",
       "history": {
         "previous_price_bgn": "2110.67",
         "historical_minimum_bgn": "2110.67",
         "first_observed_at_utc": "2026-12-11T16:23:10.099821Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:48.662233Z",
+        "latest_observed_at_utc": "2026-12-22T12:41:09.914908Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
+      }
+    },
+    {
+      "retailer_id": "optimal-computers",
+      "retailer_name": "Optimal Computers",
+      "product_key": "optimal-computers:sku:7329d6f0-e3dc-11f1-8ecb-0ab9880948b1",
+      "title": "Видео карта GIGABYTE RTX 5060 TI EAGLE MAX OC 16GB GDDR7",
+      "product_url": "https://optimal-computers.bg/komponenti/video-karti/video-karta-gigabyte-rtx-5060-ti-eagle-max-oc-16gb-gddr7",
+      "sku": "7329d6f0-e3dc-11f1-8ecb-0ab9880948b1",
+      "price_bgn": "2116.31",
+      "raw_price": "€1082.05",
+      "availability": "available",
+      "raw_availability": "In stock\nenabled purchase action",
+      "is_ventus_2x": false,
+      "observed_at_utc": "2026-12-22T12:39:16.154953Z",
+      "history": {
+        "previous_price_bgn": "2105.27",
+        "historical_minimum_bgn": "2017.34",
+        "first_observed_at_utc": "2026-11-20T16:51:43.538857Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:16.154953Z",
+        "latest_known_availability": "available",
+        "observation_count": 13
       }
     },
     {
@@ -1307,14 +1373,14 @@
       "availability": "available",
       "raw_availability": "наличен\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:46.802300Z",
+      "observed_at_utc": "2026-12-22T12:40:10.326024Z",
       "history": {
         "previous_price_bgn": "2135.16",
         "historical_minimum_bgn": "2075.08",
         "first_observed_at_utc": "2026-11-20T16:52:50.429873Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:46.802300Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:10.326024Z",
         "latest_known_availability": "available",
-        "observation_count": 17
+        "observation_count": 18
       }
     },
     {
@@ -1329,14 +1395,14 @@
       "availability": "available",
       "raw_availability": "КУПИ ОНЛАЙН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:18.709331Z",
+      "observed_at_utc": "2026-12-22T12:40:33.674007Z",
       "history": {
         "previous_price_bgn": "2149.46",
         "historical_minimum_bgn": "1367.13",
         "first_observed_at_utc": "2026-08-05T20:02:13.488200Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:18.709331Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:33.674007Z",
         "latest_known_availability": "available",
-        "observation_count": 111
+        "observation_count": 112
       }
     },
     {
@@ -1351,14 +1417,14 @@
       "availability": "available",
       "raw_availability": "In stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:33:56.700486Z",
+      "observed_at_utc": "2026-12-22T12:39:18.379464Z",
       "history": {
         "previous_price_bgn": "2159.67",
         "historical_minimum_bgn": "2159.67",
         "first_observed_at_utc": "2026-12-11T16:20:02.290983Z",
-        "latest_observed_at_utc": "2026-12-21T23:33:56.700486Z",
+        "latest_observed_at_utc": "2026-12-22T12:39:18.379464Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
       }
     },
     {
@@ -1373,14 +1439,14 @@
       "availability": "available",
       "raw_availability": "наличен\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:49.386280Z",
+      "observed_at_utc": "2026-12-22T12:40:11.992123Z",
       "history": {
         "previous_price_bgn": "2204.49",
         "historical_minimum_bgn": "2142.46",
         "first_observed_at_utc": "2026-11-20T16:52:52.289344Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:49.386280Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:11.992123Z",
         "latest_known_availability": "available",
-        "observation_count": 17
+        "observation_count": 18
       }
     },
     {
@@ -1395,14 +1461,14 @@
       "availability": "available",
       "raw_availability": "наличен\nIn stock\nenabled purchase action",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:34:57.434664Z",
+      "observed_at_utc": "2026-12-22T12:40:14.021305Z",
       "history": {
         "previous_price_bgn": "2226.46",
         "historical_minimum_bgn": "2226.46",
         "first_observed_at_utc": "2026-12-11T16:22:03.710693Z",
-        "latest_observed_at_utc": "2026-12-21T23:34:57.434664Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:14.021305Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
       }
     },
     {
@@ -1417,14 +1483,14 @@
       "availability": "available",
       "raw_availability": "КУПИ ОНЛАЙН",
       "is_ventus_2x": false,
-      "observed_at_utc": "2026-12-21T23:35:15.124266Z",
+      "observed_at_utc": "2026-12-22T12:40:30.276150Z",
       "history": {
         "previous_price_bgn": "2305.92",
         "historical_minimum_bgn": "2305.92",
         "first_observed_at_utc": "2026-12-11T16:22:24.579392Z",
-        "latest_observed_at_utc": "2026-12-21T23:35:15.124266Z",
+        "latest_observed_at_utc": "2026-12-22T12:40:30.276150Z",
         "latest_known_availability": "available",
-        "observation_count": 8
+        "observation_count": 9
       }
     }
   ],
@@ -1435,11 +1501,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 1,
-      "duration_seconds": "9.791613",
+      "duration_seconds": "9.324817",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 1: Allstore product page did not expose one graphics-engine row",
       "last_successful_scan_at_utc": "2026-08-25T17:45:01.154418Z",
-      "consecutive_comparable_failures": 22,
+      "consecutive_comparable_failures": 23,
       "needs_diagnosis": true
     },
     {
@@ -1448,7 +1514,7 @@
       "status": "blocked",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "0.197732",
+      "duration_seconds": "0.178146",
       "failure_code": "blocked_access_denied",
       "failure_message": "HTTP 403",
       "last_successful_scan_at_utc": null,
@@ -1461,7 +1527,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "1.706476",
+      "duration_seconds": "2.069566",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1474,11 +1540,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 4,
-      "duration_seconds": "15.213371",
+      "duration_seconds": "16.078272",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 4: Datacom product page did not expose exactly one Product/Offer pair bound to the candidate name and final URL",
       "last_successful_scan_at_utc": "2026-08-14T06:42:04.591827Z",
-      "consecutive_comparable_failures": 78,
+      "consecutive_comparable_failures": 79,
       "needs_diagnosis": true
     },
     {
@@ -1487,7 +1553,7 @@
       "status": "completed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "2.64273",
+      "duration_seconds": "2.705701",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1500,7 +1566,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 16,
-      "duration_seconds": "9.090254",
+      "duration_seconds": "11.083339",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1513,7 +1579,7 @@
       "status": "completed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "1.843826",
+      "duration_seconds": "1.823647",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1526,7 +1592,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 3,
-      "duration_seconds": "2.655129",
+      "duration_seconds": "2.605765",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1539,11 +1605,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "0.969089",
+      "duration_seconds": "0.905364",
       "failure_code": "listing_extraction_unhealthy",
       "failure_message": "JMT listing contained zero cards without its explicit empty-result marker",
       "last_successful_scan_at_utc": "2026-08-25T17:45:29.972369Z",
-      "consecutive_comparable_failures": 55,
+      "consecutive_comparable_failures": 56,
       "needs_diagnosis": true
     },
     {
@@ -1552,11 +1618,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "0.718178",
+      "duration_seconds": "2.214612",
       "failure_code": "listing_extraction_unhealthy",
       "failure_message": "Megamag listing contained zero visible cards without its exact empty notice",
       "last_successful_scan_at_utc": "2026-08-25T17:45:34.563169Z",
-      "consecutive_comparable_failures": 55,
+      "consecutive_comparable_failures": 56,
       "needs_diagnosis": true
     },
     {
@@ -1565,7 +1631,7 @@
       "status": "completed",
       "accepted_offer_count": 2,
       "candidates_reviewed": 11,
-      "duration_seconds": "6.694601",
+      "duration_seconds": "7.065181",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1576,9 +1642,9 @@
       "retailer_id": "optimal-computers",
       "retailer_name": "Optimal Computers",
       "status": "completed",
-      "accepted_offer_count": 2,
+      "accepted_offer_count": 3,
       "candidates_reviewed": 3,
-      "duration_seconds": "2.911304",
+      "duration_seconds": "7.988307",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1591,11 +1657,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 5,
-      "duration_seconds": "12.313106",
+      "duration_seconds": "16.938523",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 5: Ozone product page did not expose exactly one Product/Offer binding for its visible heading and page URL",
       "last_successful_scan_at_utc": "2026-08-25T17:46:09.208826Z",
-      "consecutive_comparable_failures": 55,
+      "consecutive_comparable_failures": 56,
       "needs_diagnosis": true
     },
     {
@@ -1604,7 +1670,7 @@
       "status": "blocked",
       "accepted_offer_count": 0,
       "candidates_reviewed": 0,
-      "duration_seconds": "0.217561",
+      "duration_seconds": "0.217598",
       "failure_code": "blocked_access_denied",
       "failure_message": "HTTP 403",
       "last_successful_scan_at_utc": "2026-08-22T05:41:37.913030Z",
@@ -1617,7 +1683,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 10,
-      "duration_seconds": "6.342836",
+      "duration_seconds": "7.656411",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1629,8 +1695,8 @@
       "retailer_name": "PRO-BG",
       "status": "completed",
       "accepted_offer_count": 4,
-      "candidates_reviewed": 8,
-      "duration_seconds": "13.959991",
+      "candidates_reviewed": 5,
+      "duration_seconds": "12.183856",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1643,7 +1709,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "4.938517",
+      "duration_seconds": "4.846234",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1656,7 +1722,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "6.103804",
+      "duration_seconds": "6.199945",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1669,7 +1735,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 3,
-      "duration_seconds": "16.772748",
+      "duration_seconds": "7.526801",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1680,9 +1746,9 @@
       "retailer_id": "vario",
       "retailer_name": "Vario",
       "status": "completed",
-      "accepted_offer_count": 3,
+      "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "2.661685",
+      "duration_seconds": "2.620394",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1695,11 +1761,11 @@
       "status": "failed",
       "accepted_offer_count": 0,
       "candidates_reviewed": 12,
-      "duration_seconds": "7.839928",
+      "duration_seconds": "7.278251",
       "failure_code": "unresolved_cheaper_candidate",
       "failure_message": "Could not validate listing position 12: Xtreme product page did not expose one visible external-supplier status",
       "last_successful_scan_at_utc": "2026-11-05T15:16:09.074993Z",
-      "consecutive_comparable_failures": 19,
+      "consecutive_comparable_failures": 20,
       "needs_diagnosis": true
     },
     {
@@ -1708,7 +1774,7 @@
       "status": "completed",
       "accepted_offer_count": 3,
       "candidates_reviewed": 5,
-      "duration_seconds": "20.302376",
+      "duration_seconds": "19.32059",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1721,7 +1787,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "3.546565",
+      "duration_seconds": "4.688",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1734,7 +1800,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 9,
-      "duration_seconds": "9.976018",
+      "duration_seconds": "9.87188",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1747,7 +1813,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 4,
-      "duration_seconds": "3.877396",
+      "duration_seconds": "6.326743",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1758,9 +1824,9 @@
       "retailer_id": "ezona",
       "retailer_name": "eZona",
       "status": "completed",
-      "accepted_offer_count": 2,
+      "accepted_offer_count": 3,
       "candidates_reviewed": 3,
-      "duration_seconds": "2.936911",
+      "duration_seconds": "5.711221",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
@@ -1773,7 +1839,7 @@
       "status": "completed",
       "accepted_offer_count": 4,
       "candidates_reviewed": 16,
-      "duration_seconds": "38.167645",
+      "duration_seconds": "36.030608",
       "failure_code": null,
       "failure_message": null,
       "last_successful_scan_at_utc": null,
